@@ -5,7 +5,11 @@ from dotenv import load_dotenv
 from openai import OpenAI
 
 
-DEFAULT_MODEL = os.getenv("OPENROUTER_MODEL", "anthropic/claude-3-haiku")
+# Modelos Claude disponíveis via OpenRouter:
+# "anthropic/claude-haiku-4-5"   — mais barato e rápido
+# "anthropic/claude-sonnet-4-5"  — equilibrado
+# "anthropic/claude-opus-4"      — mais capaz
+DEFAULT_MODEL = os.getenv("OPENROUTER_MODEL", "anthropic/claude-haiku-4-5")
 
 
 def main():
@@ -24,6 +28,7 @@ def main():
 
     response = client.chat.completions.create(
         model=DEFAULT_MODEL,
+        max_tokens=1000,
         messages=[
             {"role": "system", "content": "Você é um assistente direto e objetivo."},
             {"role": "user", "content": prompt},
