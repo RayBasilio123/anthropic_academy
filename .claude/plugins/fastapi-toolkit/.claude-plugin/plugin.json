@@ -1,0 +1,8 @@
+{
+  "name": "fastapi-toolkit",
+  "description": "Skills para desenvolvimento de APIs com FastAPI: criação de endpoints/routers/schemas Pydantic e boas práticas de estrutura de projeto.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Ray Basilio"
+  }
+}

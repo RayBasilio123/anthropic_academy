@@ -89,7 +89,7 @@ gh pr create --title "<titulo>" --body "$(cat <<'EOF'
 ## Plano de testes
 - [ ] ...
 
-🤖 Generated with [Claude Code](https://claude.com/claude-code)
+
 EOF
 )"
 ```
